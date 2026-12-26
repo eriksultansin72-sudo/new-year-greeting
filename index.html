@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="Новогоднее поздравление для самых любимых друзей." />
+  <title>С Новым годом, друзья! ✨</title>
+  <style>
+    :root{--ink:#f7f5ff;--muted:#c5c9dd;--gold:#ffda82;--mint:#a6e5d1;--night:#101a35}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:var(--night)}
+    .page{min-height:100vh;position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;padding:38px 20px 70px;background:radial-gradient(ellipse at 50% 0%,#263d65 0,transparent 55%),radial-gradient(ellipse at 12% 90%,#214552 0,transparent 35%),linear-gradient(145deg,#101a35,#152544 55%,#172b42)}
+    .page:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 80% 16%,#fff 98%,transparent),radial-gradient(2px 2px at 69% 71%,#ffda82 98%,transparent),radial-gradient(1px 1px at 34% 80%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 91% 48%,#fff 98%,transparent);background-size:230px 190px}
+    .ornament{position:absolute;z-index:-1;font-size:clamp(25px,4vw,48px);opacity:.85;animation:sway 4s ease-in-out infinite}.o1{top:12%;left:10%}.o2{top:18%;right:12%;animation-delay:-2s}.o3{bottom:15%;left:15%;animation-delay:-1s}.o4{bottom:12%;right:9%;animation-delay:-3s}@keyframes sway{50%{transform:translateY(-10px) rotate(10deg)}}
+    .card{width:min(730px,100%);text-align:center;background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.045));border:1px solid rgba(255,255,255,.2);border-radius:34px;padding:clamp(30px,7vw,72px);box-shadow:0 28px 90px #060e20a8;backdrop-filter:blur(10px);position:relative}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#ffe7ae;background:#ffda821c;border:1px solid #ffda8233;padding:9px 16px;border-radius:99px;font-weight:700;font-size:.88rem;letter-spacing:.03em}
+    h1{font-size:clamp(2.7rem,8vw,5.6rem);line-height:.98;letter-spacing:-.065em;margin:28px 0 18px;font-weight:850}h1 span{color:var(--gold);display:block;text-shadow:0 4px 28px #ffda8238}
+    .lead{font-size:clamp(1.05rem,2.4vw,1.3rem);line-height:1.65;color:var(--muted);max-width:550px;margin:0 auto}
+    .divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:32px auto;color:var(--gold)}.divider:before,.divider:after{content:"";height:1px;width:62px;background:#ffda8250}
+    .wish{font-family:Georgia,serif;font-size:clamp(1.2rem,3vw,1.62rem);line-height:1.58;max-width:540px;margin:0 auto;color:#f7f5ff}
+    .signature{margin-top:24px;color:var(--muted);font-weight:650}.signature strong{color:var(--gold)}
+    .gallery-link{display:inline-block;margin-top:30px;border:1px solid #ffda8280;border-radius:999px;color:var(--gold);padding:14px 21px;text-decoration:none;font-weight:800;transition:background .18s,transform .18s}.gallery-link:hover{background:#ffda821c;transform:translateY(-2px)}button{margin-top:16px;border:0;border-radius:999px;background:var(--gold);color:#18203a;padding:15px 23px;font-family:inherit;font-weight:800;font-size:1rem;cursor:pointer;box-shadow:0 8px 26px #ffda8233;transition:transform .18s,filter .18s}button:hover{transform:translateY(-2px);filter:brightness(1.06)}button:focus-visible{outline:3px solid white;outline-offset:4px}
+    .note{font-size:.84rem;color:#b8c2db;margin-top:18px}.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}footer{text-align:center;padding:0 20px 26px;color:#9da8c1;font-size:.82rem}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <span class="ornament o1" aria-hidden="true">✦</span><span class="ornament o2" aria-hidden="true">❄</span><span class="ornament o3" aria-hidden="true">✧</span><span class="ornament o4" aria-hidden="true">❄</span>
+    <section class="card" aria-labelledby="title">
+      <div class="eyebrow"><span aria-hidden="true">✧</span> тёплое послание в праздничную ночь</div>
+      <h1 id="title">С Новым<span>годом, пацаны!</span></h1>
+      <p class="lead">Пусть новый год начнётся с улыбки, любимых людей рядом и ощущения, что впереди — много хорошего.</p>
+      <div class="divider" aria-hidden="true">✦</div>
+      <p class="wish">Желаю вам здоровья, уюта и побольше счастливых моментов. Пусть мечты понемногу становятся планами, планы — приятными приключениями, а в любой день найдётся повод собраться, посмеяться и поднять бокалы за нашу дружбу!</p>
+      
+      <a class="gallery-link" href="gallery.html">Наши фото и видео 📸</a><br><button id="surprise" type="button">Зажечь праздничное настроение ✨</button>
+      <p class="note" id="note" aria-live="polite">Пусть этот год будет добрым к каждому из вас</p>
+    </section>
+  </main>
+  <footer>Сделано с теплом для моих друзей · С Новым годом! ♥</footer>
+  <script>
+    const button=document.querySelector('#surprise'),note=document.querySelector('#note');
+    const messages=['За новые счастливые истории! 🥂','Пусть сбывается важное и неожиданно радует приятное ✨','Спасибо, что вы есть в моей жизни ♥','Обнимаю и желаю волшебного года!'];let i=0;
+    button.addEventListener('click',()=>{note.textContent=messages[i++%messages.length];const colors=['#ffda82','#a6e5d1','#c4b5fd','#fff5d6','#ff9e9e'];for(let n=0;n<34;n++){const bit=document.createElement('span');bit.className='confetti';bit.textContent=['✦','❄','•','✧'][Math.floor(Math.random()*4)];bit.style.left=Math.random()*100+'vw';bit.style.color=colors[Math.floor(Math.random()*colors.length)];bit.style.fontSize=10+Math.random()*18+'px';bit.style.animationDelay=Math.random()*.55+'s';document.body.append(bit);setTimeout(()=>bit.remove(),3600)}});
+  </script>
+</body>
+</html>
+
